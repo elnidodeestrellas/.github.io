@@ -22,7 +22,7 @@
   * { box-sizing: border-box; }
   body { margin: 0; font-family: 'Inter', system-ui, sans-serif; background: #0a0f1a; color: #f8fafc; }
   .portada { min-height: 100vh; padding: 56px 22px 40px; text-align: center;
-    background: radial-gradient(ellipse at 50% -10%, rgba(241,196,66,0.13) 0%, transparent 55%), radial-gradient(ellipse at 85% 110%, rgba(56,120,246,0.12) 0%, transparent 50%), linear-gradient(#0a0f1a, #0d1526 55%, #0a0f1a); }
+    background: radial-gradient(ellipse at 50% -10%, rgba(241,196,66,0.13) 0%, transparent 55%), radial-gradient(ellipse at 85% 110%, rgba(56,120,246,0.12) 0%, transparent 50%), linear-gradient(rgba(10,15,26,0.62), rgba(13,21,38,0.5) 55%, rgba(10,15,26,0.68)); }
   .logo-completo { width: min(300px, 72vw); border-radius: 26px; border: 1px solid rgba(241,196,66,0.45); box-shadow: 0 24px 60px rgba(0,0,0,0.55), 0 0 44px rgba(241,196,66,0.14); }
   .portada h1 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: clamp(2rem, 4.6vw, 3.1rem); color: #ffffff; margin: 30px 0 8px; }
   .portada h1 em { color: #f1c442; font-style: normal; }
@@ -48,7 +48,7 @@
   .t-peques li { color: #2c3c5c; font-weight: 500; padding: 5px 0; }
   .btn-peques { display: inline-block; padding: 13px 32px; border-radius: 999px; background: #1c2b4a; color: #ffd94d; text-decoration: none; font-family: 'Quicksand', sans-serif; font-weight: 700; font-size: 1.02rem; box-shadow: 0 8px 20px rgba(28,43,74,0.3); }
   .btn-peques:hover { background: #27396a; }
-  .pie-recibidor { text-align: center; padding: 26px 20px 34px; color: #8fa0bd; font-size: 0.85rem; background: #0a0f1a; }
+  .pie-recibidor { text-align: center; padding: 26px 20px 34px; color: #8fa0bd; font-size: 0.85rem; background: transparent; }
   .pie-recibidor a { color: #c3cede; text-decoration: underline; }
 </style>
 </head>
@@ -91,6 +91,49 @@
 </main>
 
 <footer class="pie-recibidor">© 2026 El Nido de Estrellas · <a href="legal.html">Aviso Legal y Privacidad</a> · <a href="contacto.html">Contacto</a></footer>
+
+<script>
+// Fondo estacional de la portada: las mismas reglas que la sección 6 de
+// global.js (la portada no carga global.js, así que las lleva aquí).
+(function () {
+  var hoy = new Date();
+  var mes = hoy.getMonth() + 1;
+  var dia = hoy.getDate();
+
+  var reglasFondos = [
+    { inicio: [1, 1], fin: [1, 6], archivo: "navidad.webp" },
+    { inicio: [1, 1], fin: [2, 10], archivo: "invierno.webp" },
+    { inicio: [2, 11], fin: [2, 20], archivo: "sanValentin.webp" },
+    { inicio: [3, 1], fin: [3, 31], archivo: "semanaSanta.webp" },
+    { inicio: [3, 20], fin: [4, 15], archivo: "primavera.webp" },
+    { inicio: [4, 16], fin: [4, 30], archivo: "santJordi.webp" },
+    { inicio: [6, 20], fin: [6, 30], archivo: "nocheSanjuan.webp" },
+    { inicio: [7, 1], fin: [8, 31], archivo: "verano.webp" },
+    { inicio: [9, 1], fin: [9, 20], archivo: "vueltaalcole.webp" },
+    { inicio: [9, 21], fin: [10, 24], archivo: "otoño.webp" },
+    { inicio: [10, 25], fin: [11, 5], archivo: "Halloween.webp" },
+    { inicio: [11, 6], fin: [12, 14], archivo: "invierno.webp" },
+    { inicio: [12, 15], fin: [12, 31], archivo: "navidad.webp" }
+  ];
+
+  var archivoSeleccionado = "verano.webp";
+  for (var i = 0; i < reglasFondos.length; i++) {
+    var regla = reglasFondos[i];
+    var esDespuesDeInicio = (mes > regla.inicio[0]) || (mes === regla.inicio[0] && dia >= regla.inicio[1]);
+    var esAntesDeFin = (mes < regla.fin[0]) || (mes === regla.fin[0] && dia <= regla.fin[1]);
+    if (esDespuesDeInicio && esAntesDeFin) {
+      archivoSeleccionado = regla.archivo;
+      break;
+    }
+  }
+
+  document.body.style.backgroundImage = "url('fondosweb/" + archivoSeleccionado + "')";
+  document.body.style.backgroundSize = "cover";
+  document.body.style.backgroundPosition = "center";
+  document.body.style.backgroundRepeat = "no-repeat";
+  document.body.style.backgroundAttachment = "fixed";
+})();
+</script>
 
 </body>
 </html>
