@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pequeños Aventureros | El Nido de Estrellas</title>
+    <meta name="description" content="Conoce a Leo, Mía, Max, Nora, Nico y Sofía, los seis Pequeños Aventureros de El Nido de Estrellas: sus fotos, sus aventuras y sus libros de cuentos para niños de 2 a 6 años.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <!-- Script de análisis (GoatCounter) -->
+    <script data-goatcounter="https://elnidodeestrellas.goatcounter.com/count"
+            async src="https://gc.zgo.at/count.js"></script>
+    <style>
+        .aventureros-cabecera { text-align: center; margin-bottom: 40px; }
+        .aventureros-cabecera h1 { color: #ffffff; font-family: 'Quicksand', sans-serif; font-size: 2.4rem; margin-bottom: 10px; }
+        .aventureros-cabecera p { color: #dceeff; font-size: 1.15rem; line-height: 1.6; max-width: 640px; margin: 0 auto; }
+        .aventurero { max-width: 980px; margin: 0 auto 34px; background: #ffffff; border-radius: 30px; box-shadow: 0 20px 44px rgba(0,0,0,0.35); padding: 34px; display: grid; grid-template-columns: 340px 1fr; gap: 34px; font-family: 'Quicksand', sans-serif; }
+        @media (max-width: 760px) { .aventurero { grid-template-columns: 1fr; padding: 24px; } }
+        .aventurero-fotos img.grande { width: 100%; border-radius: 22px; display: block; }
+        .aventurero-fotos .mini { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
+        .aventurero-fotos .mini img { width: 100%; border-radius: 16px; display: block; aspect-ratio: 1; object-fit: cover; }
+        .aventurero-texto .etiqueta { display: inline-block; background: #14532d; color: #ffd94d; font-weight: 700; border-radius: 999px; padding: 5px 16px; font-size: 0.95rem; margin: 0 0 12px; }
+        .aventurero-texto h2 { font-size: 2.4rem; margin: 0 0 14px; color: #14532d; }
+        .aventurero-texto p { font-size: 1.18rem; line-height: 1.75; color: #2c3c5c; margin: 0 0 16px; }
+        .aventurero-texto .anzuelo { background: #fdf6df; border: 2px dashed #eab308; border-radius: 18px; padding: 16px 20px; font-size: 1.12rem; }
+        .aventurero-texto a.boton { display: inline-block; margin-top: 8px; background: #14532d; color: #ffd94d; font-weight: 700; font-size: 1.1rem; text-decoration: none; border-radius: 999px; padding: 13px 30px; }
+        .cuentos-aventureros { max-width: 980px; margin: 54px auto 20px; text-align: center; font-family: 'Quicksand', sans-serif; }
+        .cuentos-aventureros h2 { color: #ffffff; font-size: 2.1rem; margin: 0 0 10px; }
+        .cuentos-aventureros > p { color: #dceeff; font-size: 1.12rem; line-height: 1.6; max-width: 620px; margin: 0 auto 30px; }
+        .libros-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; text-align: left; }
+        @media (max-width: 760px) { .libros-grid { grid-template-columns: 1fr; } }
+        .libro-aventurero { background: #ffffff; border-radius: 24px; padding: 24px; box-shadow: 0 16px 36px rgba(0,0,0,0.3); }
+        .libro-aventurero img { width: 100%; border-radius: 16px; display: block; margin-bottom: 16px; }
+        .libro-aventurero h3 { color: #14532d; font-size: 1.35rem; margin: 0 0 8px; line-height: 1.3; }
+        .libro-aventurero p { color: #2c3c5c; font-size: 1.05rem; line-height: 1.65; margin: 0 0 14px; }
+        .libro-aventurero .precio { font-weight: 700; color: #14532d; font-size: 1.15rem; }
+        .libro-aventurero a.boton { display: inline-block; background: #14532d; color: #ffd94d; font-weight: 700; text-decoration: none; border-radius: 999px; padding: 11px 24px; }
+        .libro-pronto { background: rgba(255,255,255,0.08); border: 2px dashed #ffd94d; border-radius: 24px; padding: 24px; display: flex; flex-direction: column; justify-content: center; text-align: center; }
+        .libro-pronto .estrella { font-size: 3rem; margin: 0 0 10px; }
+        .libro-pronto h3 { color: #ffd94d; font-size: 1.35rem; margin: 0 0 8px; }
+        .libro-pronto p { color: #dceeff; font-size: 1.05rem; line-height: 1.65; margin: 0; }
+    </style>
+</head>
+<body>
+
+   <!-- Menú de navegación automatizado mediante nav-peques.js -->
+   <div id="menu-container"></div>
+
+    <main class="main-content">
+        <section class="aventureros-cabecera">
+            <h1>🌴 Pequeños Aventureros 🌴</h1>
+            <p>Seis niños valientes, seis grandes aventuras. Conócelos uno a uno… ¡y elige con quién quieres viajar hoy!</p>
+        </section>
+
+        <section class="aventurero">
+            <div class="aventurero-fotos">
+                <img class="grande" src="img/aventureros/leo-1.webp" alt="Leo, el pequeño pirata, mirando el faro con su catalejo" loading="lazy">
+                <div class="mini">
+                    <img src="img/aventureros/leo-2.webp" alt="Leo dentro del faro" loading="lazy">
+                    <img src="img/aventureros/leo-3.webp" alt="Leo remando junto a la ballenita" loading="lazy">
+                </div>
+            </div>
+            <div class="aventurero-texto">
+                <p class="etiqueta">El pirata bueno</p>
+                <h2>Leo</h2>
+              <p>Leo es un niño valiente y muy curioso. Le encanta el mar, los barcos y los mapas antiguos. Cuando ve una isla a lo lejos, ya está pensando en qué tesoro puede estar escondido entre las palmeras.</p>
+              <p>En su primera aventura siguió un mapa que decía: «Sigue las palmeras y busca la equis», hasta encontrar un tesoro de verdad. En la segunda se vistió de pirata, pero no para robar: ayudó a encender el faro para que los barcos llegaran bien a puerto. Porque Leo es así: fuerte y bueno, de los que siempre ayudan a los demás.</p>
+                <p class="anzuelo">🐳 Y muy pronto le espera una aventura nueva: remar junto a una ballenita que busca a su mamá. ¿Quieres acompañarle?</p>
+                <a class="boton" href="#cuentos">Ver los libros de Leo</a>
+            </div>
+        </section>
+
+        <section class="aventurero">
+            <div class="aventurero-fotos">
+                <img class="grande" src="img/aventureros/mia-1.webp" alt="Mía explorando con su mochila" loading="lazy">
+                <div class="mini">
+                    <img src="img/aventureros/mia-2.webp" alt="Mía en la cueva de cristal" loading="lazy">
+                    <img src="img/aventureros/mia-3.webp" alt="Mía buscando la cascada escondida" loading="lazy">
+                </div>
+            </div>
+            <div class="aventurero-texto">
+                <p class="etiqueta">La exploradora valiente</p>
+                <h2>Mía</h2>
+              <p>Mía es una exploradora de verdad. Lleva su mochila, su sombrero y unos ojos muy abiertos, porque en la selva siempre hay algo nuevo que descubrir: una flor gigante, un pájaro de colores o un camino que nadie ha pisado.</p>
+              <p>En su primera aventura cruzó la selva entera sin rendirse. En la segunda encontró una cueva de cristal que brillaba como un cielo lleno de estrellas. Mía no tiene miedo a perderse, porque sabe que cada camino nuevo guarda una sorpresa.</p>
+                <p class="anzuelo">💦 Y muy pronto seguirá el sonido del agua hasta una cascada escondida que nadie ha visto jamás. ¿Vienes con ella?</p>
+                <a class="boton" href="#cuentos">Ver los libros de Mía</a>
+            </div>
+        </section>
+
+        <section class="aventurero">
+            <div class="aventurero-fotos">
+                <img class="grande" src="img/aventureros/max-1.webp" alt="Max con su traje de astronauta" loading="lazy">
+                <div class="mini">
+                    <img src="img/aventureros/max-2.webp" alt="Max visitando Marte" loading="lazy">
+                    <img src="img/aventureros/max-3.webp" alt="Max viajando a Saturno" loading="lazy">
+                </div>
+            </div>
+            <div class="aventurero-texto">
+                <p class="etiqueta">El astronauta soñador</p>
+                <h2>Max</h2>
+              <p>Max sueña con las estrellas. Por la noche mira la Luna desde su ventana y se imagina paseando por ella con su traje de astronauta, dando saltitos pequeños en el polvo brillante.</p>
+              <p>En su primera aventura viajó hasta la Luna. En la segunda llegó aún más lejos: visitó Marte, el planeta rojo. Max es curioso y paciente, y sabe que para llegar lejos hay que soñar en grande y no dejar de mirar al cielo.</p>
+                <p class="anzuelo">🪐 Y muy pronto su cohete pondrá rumbo a Saturno, el planeta de los anillos. ¿Te apuntas al viaje?</p>
+                <a class="boton" href="#cuentos">Ver los libros de Max</a>
+            </div>
+        </section>
+
+        <section class="aventurero">
+            <div class="aventurero-fotos">
+                <img class="grande" src="img/aventureros/nora-1.webp" alt="Nora buceando entre peces de colores" loading="lazy">
+                <div class="mini">
+                    <img src="img/aventureros/nora-2.webp" alt="Nora cuidando a la tortuga" loading="lazy">
+                    <img src="img/aventureros/nora-3.webp" alt="Nora explorando el barco hundido" loading="lazy">
+                </div>
+            </div>
+            <div class="aventurero-texto">
+                <p class="etiqueta">La buceadora amiga del mar</p>
+                <h2>Nora</h2>
+              <p>Nora adora el mar. Con sus gafas de bucear y sus aletas, baja al agua azul a saludar a los peces, a las estrellas de mar y a todos los animales que viven bajo las olas.</p>
+              <p>En su primera aventura nadó con los delfines, que saltaban y reían a su lado. En la segunda cuidó a una tortuga marina hasta dejarla sana y feliz. Nora sabe que el mar es la casa de muchos amigos, y que hay que cuidarlo entre todos.</p>
+                <p class="anzuelo">⚓ Y muy pronto bajará a explorar un barco hundido lleno de secretos. ¿Buceas con ella?</p>
+                <a class="boton" href="#cuentos">Ver los libros de Nora</a>
+            </div>
+        </section>
+
+        <section class="aventurero">
+            <div class="aventurero-fotos">
+                <img class="grande" src="img/aventureros/nico-1.webp" alt="Nico pilotando su avioneta" loading="lazy">
+                <div class="mini">
+                    <img src="img/aventureros/nico-2.webp" alt="Nico cruzando el arcoíris" loading="lazy">
+                    <img src="img/aventureros/nico-3.webp" alt="Nico llevando el correo a la isla" loading="lazy">
+                </div>
+            </div>
+            <div class="aventurero-texto">
+                <p class="etiqueta">El piloto de las nubes</p>
+                <h2>Nico</h2>
+              <p>Nico vuela en su avioneta roja entre las nubes. Desde arriba, las casas parecen de juguete, los ríos brillan como cintas de plata y el viento le hace cosquillas en la cara.</p>
+              <p>En su primera aventura voló entre las nubes más blancas y suaves. En la segunda cruzó un arcoíris entero, color a color, hasta el otro lado. Nico es alegre y generoso: si alguien necesita ayuda desde el cielo, él siempre llega volando.</p>
+                <p class="anzuelo">✉️ Y muy pronto llevará el correo a una isla lejana donde todos le esperan. ¿Subes a su avioneta?</p>
+                <a class="boton" href="#cuentos">Ver los libros de Nico</a>
+            </div>
+        </section>
+
+        <section class="aventurero">
+            <div class="aventurero-fotos">
+                <img class="grande" src="img/aventureros/sofia-1.webp" alt="Sofía subiendo a la montaña" loading="lazy">
+                <div class="mini">
+                    <img src="img/aventureros/sofia-2.webp" alt="Sofía ayudando a la cabrita" loading="lazy">
+                    <img src="img/aventureros/sofia-3.webp" alt="Sofía buscando el lago escondido" loading="lazy">
+                </div>
+            </div>
+            <div class="aventurero-texto">
+                <p class="etiqueta">La montañera de buen corazón</p>
+                <h2>Sofía</h2>
+              <p>Sofía ama las montañas. Con su mochila y sus botas, sube por los senderos cantando, saluda a las cabras y respira el aire limpio de las cumbres, donde casi se pueden tocar las nubes.</p>
+              <p>En su primera aventura subió a la montaña más alta de todas. En la segunda ayudó a una cabrita perdida a volver con su familia. Sofía es fuerte y cariñosa, y sabe que en la montaña nadie camina solo: siempre hay un amigo cerca.</p>
+                <p class="anzuelo">🏞️ Y muy pronto buscará un lago escondido entre las rocas, donde el agua es tan clara como un espejo. ¿La acompañas?</p>
+                <a class="boton" href="#cuentos">Ver los libros de Sofía</a>
+            </div>
+        </section>
+
+        <section class="cuentos-aventureros" id="cuentos">
+            <h2>📚 Los cuentos de los aventureros</h2>
+            <p>Cada libro trae seis cuentos, uno de cada aventurero, con ilustraciones bonitas y letra clara. Para leer y soñar despiertos, de 2 a 6 años.</p>
+            <div class="libros-grid">
+                <article class="libro-aventurero">
+                    <img src="img/portada-aventuras.jpg" alt="Portada de Pequeños aventureros, de Alberto P.G." loading="lazy">
+                    <h3>Pequeños aventureros</h3>
+                    <p>Leo busca un tesoro, Mía cruza la selva, Max viaja a la Luna, Nora nada con los delfines, Nico vuela entre las nubes y Sofía sube a la montaña más alta.</p>
+                    <p class="precio">11,43 €</p>
+                    <a class="boton" href="https://www.amazon.es/dp/B0HWVC257X" target="_blank" rel="noopener">Comprar en Amazon</a>
+                </article>
+                <article class="libro-aventurero">
+                    <img src="img/portada-aventuras2.jpg" alt="Portada de Pequeños aventureros: Seis nuevas aventuras, de Alberto P.G." loading="lazy">
+                    <h3>Pequeños aventureros: Seis nuevas aventuras</h3>
+                    <p>Leo ayuda al faro, Mía encuentra la cueva de cristal, Max visita Marte, Nora cuida a la tortuga, Nico cruza el arcoíris y Sofía salva a la cabrita.</p>
+                    <p class="precio">11,43 €</p>
+                    <a class="boton" href="https://www.amazon.es/dp/B0HX27XUVL" target="_blank" rel="noopener">Comprar en Amazon</a>
+                </article>
+                <article class="libro-pronto">
+                    <p class="estrella">⭐</p>
+                    <h3>Muy pronto: Seis aventuras más</h3>
+                    <p>La ballenita de Leo, la cascada de Mía, Saturno, el barco hundido, el correo de Nico y el lago de Sofía. El tercer libro viene en camino…</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer></footer>
+
+<script src="global.js"></script>
+<script src="nav-peques.js"></script>
+</body>
+</html>
