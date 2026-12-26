@@ -49,6 +49,19 @@
   .btn-peques { display: inline-block; padding: 13px 32px; border-radius: 999px; background: #1c2b4a; color: #ffd94d; text-decoration: none; font-family: 'Quicksand', sans-serif; font-weight: 700; font-size: 1.02rem; box-shadow: 0 8px 20px rgba(28,43,74,0.3); }
   .btn-peques:hover { background: #27396a; }
   .pie-recibidor { text-align: center; padding: 26px 20px 34px; color: #8fa0bd; font-size: 0.85rem; background: transparent; }
+
+  .novedades { max-width: 980px; margin: 48px auto 0; text-align: center; }
+  .novedades .kicker { font-size: 0.72rem; letter-spacing: 0.26em; text-transform: uppercase; color: #f1c442; margin: 0 0 8px; }
+  .novedades h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 2rem; font-weight: 600; color: #ffffff; margin: 0 0 6px; }
+  .novedades .divisor { color: #f1c442; margin: 0 0 26px; font-size: 0.9rem; letter-spacing: 0.6em; }
+  .novedades-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; text-align: left; }
+  @media (max-width: 760px) { .novedades-grid { grid-template-columns: 1fr; } }
+  .novedad { background: linear-gradient(160deg, rgba(16,26,48,0.92), rgba(11,17,32,0.92)); border: 1px solid rgba(241,196,66,0.35); border-radius: 20px; padding: 26px 26px 24px; box-shadow: 0 16px 36px rgba(0,0,0,0.4); }
+  .novedad .etiqueta { font-size: 0.68rem; letter-spacing: 0.22em; text-transform: uppercase; color: #f1c442; margin: 0 0 10px; }
+  .novedad h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.45rem; font-weight: 600; color: #ffffff; margin: 0 0 8px; line-height: 1.25; }
+  .novedad p { color: #c3cede; line-height: 1.6; margin: 0 0 16px; font-size: 0.96rem; }
+  .novedad a { color: #f1c442; text-decoration: none; font-weight: 600; }
+  .novedad a:hover { text-decoration: underline; }
   .pie-recibidor a { color: #c3cede; text-decoration: underline; }
 </style>
 </head>
@@ -86,6 +99,33 @@
       <a class="btn-peques" href="peques.html">¡A soñar!</a>
     </section>
   </div>
+
+
+  <section class="novedades">
+    <p class="kicker">✦ Lo último del Nido ✦</p>
+    <h2>Novedades</h2>
+    <p class="divisor">— ✦ —</p>
+    <div class="novedades-grid">
+      <article class="novedad">
+        <p class="etiqueta">Navidad · 24 de diciembre</p>
+        <h3>Feliz Navidad desde el Nido</h3>
+        <p>Nuestra tarjeta de Navidad, con el árbol y la estrella del Nido, ya está en Instagram.</p>
+        <a href="https://www.instagram.com/p/DhV54cDDCcR/" target="_blank" rel="noopener">Ver la tarjeta →</a>
+      </article>
+      <article class="novedad">
+        <p class="etiqueta">Videocuento nuevo · 21 de diciembre</p>
+        <h3>El desfile de las estrellas fugaces</h3>
+        <p>El videocuento 18 ya está en nuestro canal de YouTube, para verlo en familia.</p>
+        <a href="https://youtu.be/WT9QyOejc84" target="_blank" rel="noopener">Ver el videocuento →</a>
+      </article>
+      <article class="novedad">
+        <p class="etiqueta">Libro nuevo · 20 de diciembre</p>
+        <h3>Pequeños aventureros: Seis nuevas aventuras</h3>
+        <p>Seis cuentos nuevos de Leo y compañía, ya a la venta en Amazon.</p>
+        <a href="libros.html">Ver nuestros libros →</a>
+      </article>
+    </div>
+  </section>
 
   <p style="text-align: center; margin: 26px 0 0; color: #cbb98a;">¿Buscas algo concreto? <a href="buscar.html" style="color: #f1c442;">Buscar en la web</a></p>
 </main>
