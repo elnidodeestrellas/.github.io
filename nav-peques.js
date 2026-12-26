@@ -18,6 +18,7 @@ document.addEventListener("DOMContentLoaded", () => {
             .nido-botones-peques .nido-escuchar { background: #dceeff !important; }
             .nido-botones-peques .nido-juegos { background: #ffe3ec !important; }
             .nido-botones-peques .nido-colorear { background: #e2f5e3 !important; }
+            .nido-botones-peques .nido-aventureros { background: #fff3b0 !important; }
             .nido-botones-peques .nido-desplegable { position: relative; }
             .nido-botones-peques .nido-panel { position: absolute; top: calc(100% + 12px); left: 50%; transform: translate(-50%, 6px); min-width: 230px; max-width: calc(100vw - 16px); background: #ffffff; border-radius: 18px; padding: 10px; opacity: 0; visibility: hidden; transition: opacity 0.2s ease, transform 0.2s ease, visibility 0s linear 0.25s; box-shadow: 0 18px 36px rgba(0,0,0,0.35); z-index: 1001; }
             .nido-botones-peques .nido-panel::before { content: ""; position: absolute; top: -16px; left: 0; right: 0; height: 16px; }
@@ -76,6 +77,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 </div>
               </div>
               <a href="audios-lista.html" class="nido-escuchar">🎧 Escuchar</a>
+              <a href="pequenos-aventureros.html" class="nido-aventureros">🌴 Pequeños Aventureros</a>
               <div class="nido-desplegable">
                 <button type="button" class="nido-juegos">🎮 Juegos</button>
                 <div class="nido-panel">
