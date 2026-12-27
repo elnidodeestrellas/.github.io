@@ -47,6 +47,16 @@
         .selector-aventureros a:hover img { transform: translateY(-3px); }
         .selector-aventureros a.activo { color: #ffd94d; }
         .selector-aventureros a.activo img { border-color: #ffd94d; box-shadow: 0 0 0 4px rgba(255,217,77,0.35), 0 8px 20px rgba(0,0,0,0.35); }
+
+        .tarjetas-aventureros { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; max-width: 980px; margin: 0 auto 44px; font-family: 'Quicksand', sans-serif; }
+        @media (max-width: 760px) { .tarjetas-aventureros { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 480px) { .tarjetas-aventureros { grid-template-columns: 1fr; } }
+        .tarjeta-aventurero { background: #ffffff; border-radius: 24px; box-shadow: 0 16px 36px rgba(0,0,0,0.32); padding: 18px; text-align: center; }
+        .tarjeta-aventurero img { width: 100%; border-radius: 16px; display: block; aspect-ratio: 1; object-fit: cover; }
+        .tarjeta-aventurero h2 { color: #14532d; font-size: 1.55rem; margin: 14px 0 4px; font-family: 'Quicksand', sans-serif; }
+        .tarjeta-aventurero .etiqueta { display: inline-block; background: #14532d; color: #ffd94d; font-weight: 700; border-radius: 999px; padding: 4px 14px; font-size: 0.88rem; margin: 0 0 10px; }
+        .tarjeta-aventurero p { font-size: 1.02rem; line-height: 1.55; color: #2c3c5c; margin: 0 0 14px; }
+        .tarjeta-aventurero a.boton { display: inline-block; background: #14532d; color: #ffd94d; font-weight: 700; font-size: 0.95rem; white-space: nowrap; text-decoration: none; border-radius: 999px; padding: 11px 24px; }
     </style>
 </head>
 <body>
@@ -69,112 +79,49 @@
             <a href="aventurero-sofia.html"><img src="img/aventureros/sofia-1.webp" alt="Sofía">Sofía</a>
         </div>
 
-        <section class="aventurero">
-            <div class="aventurero-fotos">
-                <img class="grande" src="img/aventureros/leo-1.webp" alt="Leo, el pequeño pirata, mirando el faro con su catalejo" loading="lazy">
-                <div class="mini">
-                    <img src="img/aventureros/leo-2.webp" alt="Leo dentro del faro" loading="lazy">
-                    <img src="img/aventureros/leo-3.webp" alt="Leo remando junto a la ballenita" loading="lazy">
-                </div>
-            </div>
-            <div class="aventurero-texto">
-                <p class="etiqueta">El pirata bueno</p>
+        <section class="tarjetas-aventureros">
+            <article class="tarjeta-aventurero">
+                <img src="img/aventureros/leo-1.webp" alt="Leo, de los Pequeños Aventureros" loading="lazy">
                 <h2>Leo</h2>
-              <p>Leo es un niño valiente y muy curioso. Le encanta el mar, los barcos y los mapas antiguos. Cuando ve una isla a lo lejos, ya está pensando en qué tesoro puede estar escondido entre las palmeras.</p>
-              <p>En su primera aventura siguió un mapa que decía: «Sigue las palmeras y busca la equis», hasta encontrar un tesoro de verdad. En la segunda se vistió de pirata, pero no para robar: ayudó a encender el faro para que los barcos llegaran bien a puerto. Porque Leo es así: fuerte y bueno, de los que siempre ayudan a los demás.</p>
-                <p class="anzuelo">🐳 Y muy pronto le espera una aventura nueva: remar junto a una ballenita que busca a su mamá. ¿Quieres acompañarle?</p>
+                <p class="etiqueta">El pirata bueno</p>
+                <p>Vive en el mar, sigue mapas antiguos y ayuda a los barcos a llegar a puerto.</p>
                 <a class="boton" href="aventurero-leo.html">Conoce más a Leo →</a>
-            </div>
-        </section>
-
-        <section class="aventurero">
-            <div class="aventurero-fotos">
-                <img class="grande" src="img/aventureros/mia-1.webp" alt="Mía explorando con su mochila" loading="lazy">
-                <div class="mini">
-                    <img src="img/aventureros/mia-2.webp" alt="Mía en la cueva de cristal" loading="lazy">
-                    <img src="img/aventureros/mia-3.webp" alt="Mía buscando la cascada escondida" loading="lazy">
-                </div>
-            </div>
-            <div class="aventurero-texto">
-                <p class="etiqueta">La exploradora valiente</p>
+            </article>
+            <article class="tarjeta-aventurero">
+                <img src="img/aventureros/mia-1.webp" alt="Mía, de los Pequeños Aventureros" loading="lazy">
                 <h2>Mía</h2>
-              <p>Mía es una exploradora de verdad. Lleva su mochila, su sombrero y unos ojos muy abiertos, porque en la selva siempre hay algo nuevo que descubrir: una flor gigante, un pájaro de colores o un camino que nadie ha pisado.</p>
-              <p>En su primera aventura cruzó la selva entera sin rendirse. En la segunda encontró una cueva de cristal que brillaba como un cielo lleno de estrellas. Mía no tiene miedo a perderse, porque sabe que cada camino nuevo guarda una sorpresa.</p>
-                <p class="anzuelo">💦 Y muy pronto seguirá el sonido del agua hasta una cascada escondida que nadie ha visto jamás. ¿Vienes con ella?</p>
+                <p class="etiqueta">La exploradora valiente</p>
+                <p>Cruza la selva con su mochila y descubre cuevas que brillan como estrellas.</p>
                 <a class="boton" href="aventurero-mia.html">Conoce más a Mía →</a>
-            </div>
-        </section>
-
-        <section class="aventurero">
-            <div class="aventurero-fotos">
-                <img class="grande" src="img/aventureros/max-1.webp" alt="Max con su traje de astronauta" loading="lazy">
-                <div class="mini">
-                    <img src="img/aventureros/max-2.webp" alt="Max visitando Marte" loading="lazy">
-                    <img src="img/aventureros/max-3.webp" alt="Max viajando a Saturno" loading="lazy">
-                </div>
-            </div>
-            <div class="aventurero-texto">
-                <p class="etiqueta">El astronauta soñador</p>
+            </article>
+            <article class="tarjeta-aventurero">
+                <img src="img/aventureros/max-1.webp" alt="Max, de los Pequeños Aventureros" loading="lazy">
                 <h2>Max</h2>
-              <p>Max sueña con las estrellas. Por la noche mira la Luna desde su ventana y se imagina paseando por ella con su traje de astronauta, dando saltitos pequeños en el polvo brillante.</p>
-              <p>En su primera aventura viajó hasta la Luna. En la segunda llegó aún más lejos: visitó Marte, el planeta rojo. Max es curioso y paciente, y sabe que para llegar lejos hay que soñar en grande y no dejar de mirar al cielo.</p>
-                <p class="anzuelo">🪐 Y muy pronto su cohete pondrá rumbo a Saturno, el planeta de los anillos. ¿Te apuntas al viaje?</p>
+                <p class="etiqueta">El astronauta soñador</p>
+                <p>Viaja en su cohete a la Luna y a Marte, y sueña con llegar a Saturno.</p>
                 <a class="boton" href="aventurero-max.html">Conoce más a Max →</a>
-            </div>
-        </section>
-
-        <section class="aventurero">
-            <div class="aventurero-fotos">
-                <img class="grande" src="img/aventureros/nora-1.webp" alt="Nora buceando entre peces de colores" loading="lazy">
-                <div class="mini">
-                    <img src="img/aventureros/nora-2.webp" alt="Nora cuidando a la tortuga" loading="lazy">
-                    <img src="img/aventureros/nora-3.webp" alt="Nora explorando el barco hundido" loading="lazy">
-                </div>
-            </div>
-            <div class="aventurero-texto">
-                <p class="etiqueta">La buceadora amiga del mar</p>
+            </article>
+            <article class="tarjeta-aventurero">
+                <img src="img/aventureros/nora-1.webp" alt="Nora, de los Pequeños Aventureros" loading="lazy">
                 <h2>Nora</h2>
-              <p>Nora adora el mar. Con sus gafas de bucear y sus aletas, baja al agua azul a saludar a los peces, a las estrellas de mar y a todos los animales que viven bajo las olas.</p>
-              <p>En su primera aventura nadó con los delfines, que saltaban y reían a su lado. En la segunda cuidó a una tortuga marina hasta dejarla sana y feliz. Nora sabe que el mar es la casa de muchos amigos, y que hay que cuidarlo entre todos.</p>
-                <p class="anzuelo">⚓ Y muy pronto bajará a explorar un barco hundido lleno de secretos. ¿Buceas con ella?</p>
+                <p class="etiqueta">La buceadora amiga del mar</p>
+                <p>Nada con delfines, cuida tortugas y conoce a todos los peces de su cala.</p>
                 <a class="boton" href="aventurero-nora.html">Conoce más a Nora →</a>
-            </div>
-        </section>
-
-        <section class="aventurero">
-            <div class="aventurero-fotos">
-                <img class="grande" src="img/aventureros/nico-1.webp" alt="Nico pilotando su avioneta" loading="lazy">
-                <div class="mini">
-                    <img src="img/aventureros/nico-2.webp" alt="Nico cruzando el arcoíris" loading="lazy">
-                    <img src="img/aventureros/nico-3.webp" alt="Nico llevando el correo a la isla" loading="lazy">
-                </div>
-            </div>
-            <div class="aventurero-texto">
-                <p class="etiqueta">El piloto de las nubes</p>
+            </article>
+            <article class="tarjeta-aventurero">
+                <img src="img/aventureros/nico-1.webp" alt="Nico, de los Pequeños Aventureros" loading="lazy">
                 <h2>Nico</h2>
-              <p>Nico vuela en su avioneta roja entre las nubes. Desde arriba, las casas parecen de juguete, los ríos brillan como cintas de plata y el viento le hace cosquillas en la cara.</p>
-              <p>En su primera aventura voló entre las nubes más blancas y suaves. En la segunda cruzó un arcoíris entero, color a color, hasta el otro lado. Nico es alegre y generoso: si alguien necesita ayuda desde el cielo, él siempre llega volando.</p>
-                <p class="anzuelo">✉️ Y muy pronto llevará el correo a una isla lejana donde todos le esperan. ¿Subes a su avioneta?</p>
+                <p class="etiqueta">El piloto de las nubes</p>
+                <p>Vuela en su avioneta roja y cruza el arcoíris de color en color.</p>
                 <a class="boton" href="aventurero-nico.html">Conoce más a Nico →</a>
-            </div>
-        </section>
-
-        <section class="aventurero">
-            <div class="aventurero-fotos">
-                <img class="grande" src="img/aventureros/sofia-1.webp" alt="Sofía subiendo a la montaña" loading="lazy">
-                <div class="mini">
-                    <img src="img/aventureros/sofia-2.webp" alt="Sofía ayudando a la cabrita" loading="lazy">
-                    <img src="img/aventureros/sofia-3.webp" alt="Sofía buscando el lago escondido" loading="lazy">
-                </div>
-            </div>
-            <div class="aventurero-texto">
-                <p class="etiqueta">La montañera de buen corazón</p>
+            </article>
+            <article class="tarjeta-aventurero">
+                <img src="img/aventureros/sofia-1.webp" alt="Sofía, de los Pequeños Aventureros" loading="lazy">
                 <h2>Sofía</h2>
-              <p>Sofía ama las montañas. Con su mochila y sus botas, sube por los senderos cantando, saluda a las cabras y respira el aire limpio de las cumbres, donde casi se pueden tocar las nubes.</p>
-              <p>En su primera aventura subió a la montaña más alta de todas. En la segunda ayudó a una cabrita perdida a volver con su familia. Sofía es fuerte y cariñosa, y sabe que en la montaña nadie camina solo: siempre hay un amigo cerca.</p>
-                <p class="anzuelo">🏞️ Y muy pronto buscará un lago escondido entre las rocas, donde el agua es tan clara como un espejo. ¿La acompañas?</p>
+                <p class="etiqueta">La montañera de buen corazón</p>
+                <p>Sube a las cumbres más altas y nunca deja a nadie atrás en el camino.</p>
                 <a class="boton" href="aventurero-sofia.html">Conoce más a Sofía →</a>
-            </div>
+            </article>
         </section>
 
         <section class="cuentos-aventureros" id="cuentos">
