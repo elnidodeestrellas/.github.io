@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sofía · Pequeños Aventureros | El Nido de Estrellas</title>
+    <meta name="description" content="Conoce a Sofía, la montañera de buen corazón de los Pequeños Aventureros de El Nido de Estrellas: sus aventuras, sus fotos y sus libros de cuentos para niños de 2 a 6 años.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <!-- Script de análisis (GoatCounter) -->
+    <script data-goatcounter="https://elnidodeestrellas.goatcounter.com/count"
+            async src="https://gc.zgo.at/count.js"></script>
+    <style>
+        .selector-aventureros { display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; max-width: 980px; margin: 0 auto 36px; font-family: 'Quicksand', sans-serif; }
+        .selector-aventureros a { text-decoration: none; text-align: center; color: #ffffff; font-weight: 700; font-size: 1.02rem; }
+        .selector-aventureros img { width: 86px; height: 86px; border-radius: 50%; object-fit: cover; display: block; margin: 0 auto 7px; border: 3px solid rgba(255,217,77,0.55); box-shadow: 0 8px 20px rgba(0,0,0,0.35); transition: transform 0.15s ease; }
+        .selector-aventureros a:hover img { transform: translateY(-3px); }
+        .selector-aventureros a.activo { color: #ffd94d; }
+        .selector-aventureros a.activo img { border-color: #ffd94d; box-shadow: 0 0 0 4px rgba(255,217,77,0.35), 0 8px 20px rgba(0,0,0,0.35); }
+
+        .volver-aventureros { max-width: 980px; margin: 90px auto 20px; font-family: 'Quicksand', sans-serif; }
+        .volver-aventureros a { color: #ffd94d; font-weight: 700; text-decoration: none; font-size: 1.05rem; }
+        .ficha-aventurero { max-width: 980px; margin: 0 auto; background: #ffffff; border-radius: 30px; box-shadow: 0 20px 44px rgba(0,0,0,0.35); padding: 38px; font-family: 'Quicksand', sans-serif; }
+        @media (max-width: 760px) { .ficha-aventurero { padding: 24px; } }
+        .ficha-cabecera { display: grid; grid-template-columns: 340px 1fr; gap: 34px; }
+        @media (max-width: 760px) { .ficha-cabecera { grid-template-columns: 1fr; } }
+        .ficha-cabecera img { width: 100%; border-radius: 22px; display: block; }
+        .ficha-aventurero .etiqueta { display: inline-block; background: #14532d; color: #ffd94d; font-weight: 700; border-radius: 999px; padding: 5px 16px; font-size: 0.95rem; margin: 0 0 12px; }
+        .ficha-aventurero h1 { font-size: 3rem; margin: 0 0 14px; color: #14532d; font-family: 'Quicksand', sans-serif; }
+        .ficha-aventurero p { font-size: 1.18rem; line-height: 1.75; color: #2c3c5c; margin: 0 0 16px; }
+        .ficha-aventurero h2 { color: #14532d; font-size: 1.7rem; margin: 34px 0 14px; font-family: 'Quicksand', sans-serif; }
+        .galeria-aventurero { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+        @media (max-width: 760px) { .galeria-aventurero { grid-template-columns: repeat(2, 1fr); } }
+        .galeria-aventurero img { width: 100%; border-radius: 16px; display: block; aspect-ratio: 1; object-fit: cover; }
+        .ficha-aventurero .anzuelo { background: #fdf6df; border: 2px dashed #eab308; border-radius: 18px; padding: 16px 20px; font-size: 1.12rem; margin-top: 26px; }
+        .ficha-botones { margin-top: 26px; display: flex; gap: 14px; flex-wrap: wrap; }
+        .ficha-botones a { display: inline-block; background: #14532d; color: #ffd94d; font-weight: 700; font-size: 1.08rem; text-decoration: none; border-radius: 999px; padding: 13px 28px; }
+        .siguiente-aventurero { max-width: 980px; margin: 26px auto 0; display: flex; justify-content: space-between; gap: 14px; font-family: 'Quicksand', sans-serif; }
+        .siguiente-aventurero a { color: #ffd94d; font-weight: 700; text-decoration: none; font-size: 1.08rem; }
+    </style>
+</head>
+<body>
+
+   <!-- Menú de navegación automatizado mediante nav-peques.js -->
+   <div id="menu-container"></div>
+
+    <main class="main-content">
+        <p class="volver-aventureros"><a href="pequenos-aventureros.html">← Todos los aventureros</a></p>
+
+        <div class="selector-aventureros" role="navigation" aria-label="Elige tu aventurero">
+            <a href="aventurero-leo.html"><img src="img/aventureros/leo-1.webp" alt="Leo">Leo</a>
+            <a href="aventurero-mia.html"><img src="img/aventureros/mia-1.webp" alt="Mía">Mía</a>
+            <a href="aventurero-max.html"><img src="img/aventureros/max-1.webp" alt="Max">Max</a>
+            <a href="aventurero-nora.html"><img src="img/aventureros/nora-1.webp" alt="Nora">Nora</a>
+            <a href="aventurero-nico.html"><img src="img/aventureros/nico-1.webp" alt="Nico">Nico</a>
+            <a href="aventurero-sofia.html" class="activo"><img src="img/aventureros/sofia-1.webp" alt="Sofía">Sofía</a>
+        </div>
+
+        <article class="ficha-aventurero">
+            <div class="ficha-cabecera">
+                <img src="img/aventureros/sofia-1.webp" alt="Sofía subiendo a la montaña con su mochila">
+                <div>
+                    <p class="etiqueta">La montañera de buen corazón</p>
+                    <h1>Sofía</h1>
+                <p>Sofía ama las montañas. Con su mochila y sus botas, sube por los senderos cantando, saluda a las cabras y respira el aire limpio de las cumbres, donde casi se pueden tocar las nubes.</p>
+                <p>Es fuerte y cariñosa, y nunca deja a nadie atrás en el camino. Sofía sabe que en la montaña nadie camina solo: siempre hay un amigo cerca, aunque sea una cabrita.</p>
+                </div>
+            </div>
+
+            <h2>Las aventuras de Sofía</h2>
+            <p>En su primera aventura, Sofía subió a la montaña más alta de todas. Paso a paso, sin rendirse, llegó a la cima y vio el mundo entero a sus pies: valles, ríos y pueblos pequeñitos.</p>
+            <p>En la segunda aventura encontró a una cabrita perdida, llorando entre las rocas. La abrigó, le dio de beber y la llevó de vuelta con su familia. ¿Cómo le dio las gracias la cabrita? Eso solo lo saben los que leen el cuento.</p>
+            <p class="anzuelo">🏞️ Y muy pronto buscará un lago escondido entre las rocas, donde el agua es tan clara como un espejo. ¿La acompañas?</p>
+
+            <h2>Fotos de sus aventuras</h2>
+            <div class="galeria-aventurero">
+                <img src="img/aventureros/sofia-g1.webp" alt="Foto de las aventuras de Sofía" loading="lazy">
+                <img src="img/aventureros/sofia-g2.webp" alt="Foto de las aventuras de Sofía" loading="lazy">
+                <img src="img/aventureros/sofia-g3.webp" alt="Foto de las aventuras de Sofía" loading="lazy">
+                <img src="img/aventureros/sofia-g4.webp" alt="Foto de las aventuras de Sofía" loading="lazy">
+                <img src="img/aventureros/sofia-g5.webp" alt="Foto de las aventuras de Sofía" loading="lazy">
+                <img src="img/aventureros/sofia-g6.webp" alt="Foto de las aventuras de Sofía" loading="lazy">
+            </div>
+
+            <div class="ficha-botones">
+                <a href="https://www.amazon.es/dp/B0HWVC257X" target="_blank" rel="noopener">📚 Libro 1: Pequeños aventureros</a>
+                <a href="https://www.amazon.es/dp/B0HX27XUVL" target="_blank" rel="noopener">📚 Libro 2: Seis nuevas aventuras</a>
+            </div>
+        </article>
+
+        <div class="siguiente-aventurero">
+            <a href="aventurero-nico.html">← Nico</a>
+            <a href="aventurero-leo.html">Leo →</a>
+        </div>
+    </main>
+
+    <footer></footer>
+
+<script src="global.js"></script>
+<script src="nav-peques.js"></script>
+</body>
+</html>

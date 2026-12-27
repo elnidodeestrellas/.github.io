@@ -40,6 +40,13 @@
         .libro-pronto .estrella { font-size: 3rem; margin: 0 0 10px; }
         .libro-pronto h3 { color: #ffd94d; font-size: 1.35rem; margin: 0 0 8px; }
         .libro-pronto p { color: #dceeff; font-size: 1.05rem; line-height: 1.65; margin: 0; }
+
+        .selector-aventureros { display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; max-width: 980px; margin: 0 auto 36px; font-family: 'Quicksand', sans-serif; }
+        .selector-aventureros a { text-decoration: none; text-align: center; color: #ffffff; font-weight: 700; font-size: 1.02rem; }
+        .selector-aventureros img { width: 86px; height: 86px; border-radius: 50%; object-fit: cover; display: block; margin: 0 auto 7px; border: 3px solid rgba(255,217,77,0.55); box-shadow: 0 8px 20px rgba(0,0,0,0.35); transition: transform 0.15s ease; }
+        .selector-aventureros a:hover img { transform: translateY(-3px); }
+        .selector-aventureros a.activo { color: #ffd94d; }
+        .selector-aventureros a.activo img { border-color: #ffd94d; box-shadow: 0 0 0 4px rgba(255,217,77,0.35), 0 8px 20px rgba(0,0,0,0.35); }
     </style>
 </head>
 <body>
@@ -52,6 +59,15 @@
             <h1>🌴 Pequeños Aventureros 🌴</h1>
             <p>Seis niños valientes, seis grandes aventuras. Conócelos uno a uno… ¡y elige con quién quieres viajar hoy!</p>
         </section>
+
+        <div class="selector-aventureros" role="navigation" aria-label="Elige tu aventurero">
+            <a href="aventurero-leo.html"><img src="img/aventureros/leo-1.webp" alt="Leo">Leo</a>
+            <a href="aventurero-mia.html"><img src="img/aventureros/mia-1.webp" alt="Mía">Mía</a>
+            <a href="aventurero-max.html"><img src="img/aventureros/max-1.webp" alt="Max">Max</a>
+            <a href="aventurero-nora.html"><img src="img/aventureros/nora-1.webp" alt="Nora">Nora</a>
+            <a href="aventurero-nico.html"><img src="img/aventureros/nico-1.webp" alt="Nico">Nico</a>
+            <a href="aventurero-sofia.html"><img src="img/aventureros/sofia-1.webp" alt="Sofía">Sofía</a>
+        </div>
 
         <section class="aventurero">
             <div class="aventurero-fotos">
@@ -67,7 +83,7 @@
               <p>Leo es un niño valiente y muy curioso. Le encanta el mar, los barcos y los mapas antiguos. Cuando ve una isla a lo lejos, ya está pensando en qué tesoro puede estar escondido entre las palmeras.</p>
               <p>En su primera aventura siguió un mapa que decía: «Sigue las palmeras y busca la equis», hasta encontrar un tesoro de verdad. En la segunda se vistió de pirata, pero no para robar: ayudó a encender el faro para que los barcos llegaran bien a puerto. Porque Leo es así: fuerte y bueno, de los que siempre ayudan a los demás.</p>
                 <p class="anzuelo">🐳 Y muy pronto le espera una aventura nueva: remar junto a una ballenita que busca a su mamá. ¿Quieres acompañarle?</p>
-                <a class="boton" href="#cuentos">Ver los libros de Leo</a>
+                <a class="boton" href="aventurero-leo.html">Conoce más a Leo →</a>
             </div>
         </section>
 
@@ -85,7 +101,7 @@
               <p>Mía es una exploradora de verdad. Lleva su mochila, su sombrero y unos ojos muy abiertos, porque en la selva siempre hay algo nuevo que descubrir: una flor gigante, un pájaro de colores o un camino que nadie ha pisado.</p>
               <p>En su primera aventura cruzó la selva entera sin rendirse. En la segunda encontró una cueva de cristal que brillaba como un cielo lleno de estrellas. Mía no tiene miedo a perderse, porque sabe que cada camino nuevo guarda una sorpresa.</p>
                 <p class="anzuelo">💦 Y muy pronto seguirá el sonido del agua hasta una cascada escondida que nadie ha visto jamás. ¿Vienes con ella?</p>
-                <a class="boton" href="#cuentos">Ver los libros de Mía</a>
+                <a class="boton" href="aventurero-mia.html">Conoce más a Mía →</a>
             </div>
         </section>
 
@@ -103,7 +119,7 @@
               <p>Max sueña con las estrellas. Por la noche mira la Luna desde su ventana y se imagina paseando por ella con su traje de astronauta, dando saltitos pequeños en el polvo brillante.</p>
               <p>En su primera aventura viajó hasta la Luna. En la segunda llegó aún más lejos: visitó Marte, el planeta rojo. Max es curioso y paciente, y sabe que para llegar lejos hay que soñar en grande y no dejar de mirar al cielo.</p>
                 <p class="anzuelo">🪐 Y muy pronto su cohete pondrá rumbo a Saturno, el planeta de los anillos. ¿Te apuntas al viaje?</p>
-                <a class="boton" href="#cuentos">Ver los libros de Max</a>
+                <a class="boton" href="aventurero-max.html">Conoce más a Max →</a>
             </div>
         </section>
 
@@ -121,7 +137,7 @@
               <p>Nora adora el mar. Con sus gafas de bucear y sus aletas, baja al agua azul a saludar a los peces, a las estrellas de mar y a todos los animales que viven bajo las olas.</p>
               <p>En su primera aventura nadó con los delfines, que saltaban y reían a su lado. En la segunda cuidó a una tortuga marina hasta dejarla sana y feliz. Nora sabe que el mar es la casa de muchos amigos, y que hay que cuidarlo entre todos.</p>
                 <p class="anzuelo">⚓ Y muy pronto bajará a explorar un barco hundido lleno de secretos. ¿Buceas con ella?</p>
-                <a class="boton" href="#cuentos">Ver los libros de Nora</a>
+                <a class="boton" href="aventurero-nora.html">Conoce más a Nora →</a>
             </div>
         </section>
 
@@ -139,7 +155,7 @@
               <p>Nico vuela en su avioneta roja entre las nubes. Desde arriba, las casas parecen de juguete, los ríos brillan como cintas de plata y el viento le hace cosquillas en la cara.</p>
               <p>En su primera aventura voló entre las nubes más blancas y suaves. En la segunda cruzó un arcoíris entero, color a color, hasta el otro lado. Nico es alegre y generoso: si alguien necesita ayuda desde el cielo, él siempre llega volando.</p>
                 <p class="anzuelo">✉️ Y muy pronto llevará el correo a una isla lejana donde todos le esperan. ¿Subes a su avioneta?</p>
-                <a class="boton" href="#cuentos">Ver los libros de Nico</a>
+                <a class="boton" href="aventurero-nico.html">Conoce más a Nico →</a>
             </div>
         </section>
 
@@ -157,7 +173,7 @@
               <p>Sofía ama las montañas. Con su mochila y sus botas, sube por los senderos cantando, saluda a las cabras y respira el aire limpio de las cumbres, donde casi se pueden tocar las nubes.</p>
               <p>En su primera aventura subió a la montaña más alta de todas. En la segunda ayudó a una cabrita perdida a volver con su familia. Sofía es fuerte y cariñosa, y sabe que en la montaña nadie camina solo: siempre hay un amigo cerca.</p>
                 <p class="anzuelo">🏞️ Y muy pronto buscará un lago escondido entre las rocas, donde el agua es tan clara como un espejo. ¿La acompañas?</p>
-                <a class="boton" href="#cuentos">Ver los libros de Sofía</a>
+                <a class="boton" href="aventurero-sofia.html">Conoce más a Sofía →</a>
             </div>
         </section>
 
